@@ -1,8 +1,9 @@
 - 👋 Hi, I’m @adiancook
-- 👀 I’m interested in applied artificial intelligence, reinforcement learning, embedded systems, and autonomous vehicles.
-- 🌱 I’m currently learning new reinforcement learning techniques, particularly actor-critic methods as applied to autonomous systems.
+- 👀 I’m interested in applied artificial intelligence, reinforcement learning, embedded systems, connected and automated vehicles, and game theory.
+- 🌱 I’m currently applying mixed reinforcement learning and game theoretic techniques across transportation domains.
 - 💞️ I’m looking to collaborate on all topics above and always willing to learn new techniques!
 - 📫 How to reach me is @adiancook everywhere!
+- LinkedIn is https://www.linkedin.com/in/adiancook.
 - Homepage is https://www.ornl.gov/staff-profile/adian-s-cook.
 - Google scholar is https://scholar.google.com/citations?user=MF7YTXoAAAAJ&hl=en.
 
